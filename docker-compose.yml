@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16          # official pgvector image, no manual extension needed
+    container_name: security_rag_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: security_rag
+      POSTGRES_USER: raguser
+      POSTGRES_PASSWORD: changeme
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/init_db.sql:/docker-entrypoint-initdb.d/init_db.sql
+
+volumes:
+  pgdata:
