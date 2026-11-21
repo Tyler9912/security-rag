@@ -113,7 +113,7 @@ This system was built with security-first principles:
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/security-rag.git
+git clone https://github.com/Tyler9912/security-rag.git
 cd security-rag
 
 # 2. Configure environment
@@ -223,7 +223,7 @@ security-rag/
 
 ## Related Projects
 
-- **[LLM Red Team Evaluator](https://github.com/YOUR_USERNAME/llm-redteam)** — automated adversarial testing framework that benchmarks this RAG system's robustness against 1,000 attack prompts across 8 categories
+- **[LLM Red Team Evaluator](https://github.com/Tyler9912/llm-redteam)** — automated adversarial testing framework that benchmarks this RAG system's robustness against 1,000 attack prompts across 8 categories
 
 ---
 
